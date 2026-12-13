@@ -1,0 +1,24 @@
+Build record for the Pythagoras.lean proof
+generated: 2026-12-13T18:43:18Z
+host: Windows, x86_64-w64-windows-gnu
+
+$ lean --version
+Lean (version 4.15.0, x86_64-w64-windows-gnu, commit 11651562caae, Release)
+
+$ lake --version
+Lake version 5.0.0-1165156 (Lean version 4.15.0)
+
+mathlib: not used, lakefile.lean declares no dependency
+sha256(Pythagoras.lean): 9b0e44a3b11b6ee5e8f66daf29520efd1ae0310b82415abaee5a3c8da17a0840
+
+$ lean.exe Pythagoras.lean
+exit code: 0
+
+$ lake.exe build
+Build completed successfully.
+exit code: 0
+
+$ lake.exe env lean Axioms.lean
+'Pythagoras.sqLen_add' depends on axioms: [propext, Quot.sound]
+'Pythagoras.pythagoras' depends on axioms: [propext, Quot.sound]
+exit code: 0
